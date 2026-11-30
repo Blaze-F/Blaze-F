@@ -166,6 +166,7 @@ observability, DevOps, and AI-assisted software engineering.
 ## 📜 Certifications
 
 - SQL Developer (SQLD)
+- Solutions Architect Associate (AWS)
 
 ---
 
